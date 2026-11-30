@@ -1,0 +1,13 @@
+{
+  "name": "humanise",
+  "private": true,
+  "type": "module",
+  "description": "An agent skill that gets coding agents to write plainly.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
